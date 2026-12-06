@@ -1,0 +1,73 @@
+name: HydrationCat
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "16"
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    ENABLE_HARDENED_RUNTIME: YES
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_STRICT_CONCURRENCY: targeted
+
+targets:
+  HydrationCat:
+    type: application
+    platform: macOS
+    sources:
+      - path: HydrationCat
+    info:
+      path: HydrationCat/Info.plist
+      properties:
+        NSPrincipalClass: NSApplication
+        LSApplicationCategoryType: public.app-category.healthcare-fitness
+        LSUIElement: true
+        NSCameraUsageDescription: "HydrationCat uses your camera to detect drinking actions on-device. No images are stored or transmitted."
+        NSHumanReadableCopyright: "Copyright © 2026 Kek Fritz. MIT License."
+        CFBundleDisplayName: HydrationCat
+        CFBundleVersion: "1"
+        CFBundleShortVersionString: "1.0.0"
+    entitlements:
+      path: HydrationCat/HydrationCat.entitlements
+    settings:
+      PRODUCT_NAME: HydrationCat
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.hydrationcat
+      MARKETING_VERSION: "1.0.0"
+      CURRENT_PROJECT_VERSION: "1"
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      ENABLE_TESTABILITY: YES
+    resources:
+      - path: HydrationCat/PrivacyInfo.xcprivacy
+    dependencies:
+      - sdk: CoreML.framework
+      - sdk: Vision.framework
+      - sdk: AVFoundation.framework
+      - sdk: Charts.framework
+      - sdk: IOKit.framework
+
+  HydrationCatTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: HydrationCatTests
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.hydrationcat.tests
+    dependencies:
+      - target: HydrationCat
+
+schemes:
+  HydrationCat:
+    build:
+      targets:
+        HydrationCat: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - HydrationCatTests
+    archive:
+      config: Release

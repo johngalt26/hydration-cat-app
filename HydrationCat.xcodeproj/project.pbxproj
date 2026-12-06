@@ -1,0 +1,651 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		028CD656C33B67FDC12513F5 /* DataExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A74EE2CC7E8E90BD165C09 /* DataExporter.swift */; };
+		047AFCDBD0A61DEEF4813D13 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC54331736BA72FF7873F20D /* IOKit.framework */; };
+		08D4574D2F08CD7A4809CCB8 /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B4B76B711B150D48582B7D98 /* Vision.framework */; };
+		0D0EC9A4B714764582A0954F /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9B243E4FD3C433FBABE021E8 /* AVFoundation.framework */; };
+		10455495F67690DFE861A44F /* StreakCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 576BD7AFD837F421A9DAB5D1 /* StreakCard.swift */; };
+		1B3FFE3713408008DB0D41E3 /* CatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6179BC91381044AAA5A9FB1 /* CatViewModel.swift */; };
+		1B66CF4E8E1CD1E17B1744D4 /* CameraPermissionHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDA908E226DC44E3D272C05D /* CameraPermissionHelper.swift */; };
+		23C99A0CF8AF5DEE60F13EB9 /* PermissionDeniedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C5F3643488F18C44C30F1C /* PermissionDeniedView.swift */; };
+		28B66632CAF559DC35C67259 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAE97D497F99E19B8BCB0D1C /* SettingsView.swift */; };
+		2BFA9779721268D0149F6DE0 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = C81035A384F6C264B7524B1C /* UserProfile.swift */; };
+		38E061BC27E84DF3FA26C7A4 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AAB330B419B316547213026 /* OnboardingView.swift */; };
+		3C357EDC7EF0BE176E0B9BDF /* CameraStatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFFD965E7D559B2FE125A9EB /* CameraStatusBadge.swift */; };
+		3F6AC70E771B3B76720F3BDD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1F3F75393682B445E20A11E0 /* PrivacyInfo.xcprivacy */; };
+		4AD40E1831C61F879185E1D0 /* DailyBarChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6B2A11F47FA632626957D4F /* DailyBarChart.swift */; };
+		4AE8587A62251F525A8DA908 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 431B6B7F6EBED649BD752190 /* AppDelegate.swift */; };
+		4C331D3B53723B73A67E0ECE /* DrinkClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0AE242E6F46E8A6D7C5433 /* DrinkClassifier.swift */; };
+		4D8BA2312B06334A7A1F91E9 /* HourlyHeatmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51B1CD8265CF444CEE770F60 /* HourlyHeatmap.swift */; };
+		4DA53F2AA4B8525CC5C17863 /* PoseKeypoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20371A531E9B98F454EE6B66 /* PoseKeypoints.swift */; };
+		5CCC65890CC6714B83A472F0 /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DFA51C95BC7B9E8BDA9EC9B /* CameraService.swift */; };
+		62327720BC8C6C90AB96AFD6 /* MenuBarStatusLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6C41A37C558399AEAB5B191 /* MenuBarStatusLabel.swift */; };
+		67CBFCC54C394B8DD89B2636 /* DailyGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA9578B556F365A0EB801A5 /* DailyGoal.swift */; };
+		67E988EED8F02E390CFB0357 /* HydrationCatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99B8ABDFC4E9140DC149DF80 /* HydrationCatApp.swift */; };
+		6B26AF507E02837FDD255A95 /* DrinkClassifierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE7AC77A6E6280EBE191935 /* DrinkClassifierTests.swift */; };
+		7117E5A0168679E819C08F1F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 94D9E53CEA42A65FFB8A75DA /* Assets.xcassets */; };
+		7CDCE1D58175E0BEE47825CD /* Charts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F06FD24AD53CC98465ECDBB5 /* Charts.framework */; };
+		814925A9D4C7E65EC90B5DC2 /* PowerMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7BC8B61A6AE74E86758168A /* PowerMonitor.swift */; };
+		9ED4200AF358BB4F180F128B /* PresenceDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F88D5CBA935701206507B4E7 /* PresenceDetector.swift */; };
+		A1C7CCD1F612B0DC2EB7E60C /* HydrationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB407BDCAD356E89F0ACB7BA /* HydrationStore.swift */; };
+		AC8217C5C0A7D4F2634B2323 /* HydrationStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B86514A4194CAF0DC4F2E93 /* HydrationStoreTests.swift */; };
+		BC4E11A3A88B0AB6DBE5E34A /* WeeklyTrendChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8C36B6B6533A157B8E87C37 /* WeeklyTrendChart.swift */; };
+		C9BC83C6A32EFCCDFE80D550 /* DrinkEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21EE8D227C2CB1A5D2B88AA9 /* DrinkEvent.swift */; };
+		CAF6D2842FF033ADAC0B325E /* CloudKitSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = C097A91A49ED83AD2F4733A4 /* CloudKitSync.swift */; };
+		CD79A9C299F5F4E68CCCC562 /* CatSpriteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67ED36A54C0573DE2C6A6B1E /* CatSpriteView.swift */; };
+		D1A6AECC5F814994AE3169B8 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32CDE85741FE409A5618DEC1 /* DashboardView.swift */; };
+		D270F55DC13A045589F6D8AA /* CoreML.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C019C66A2F7B87321B920C04 /* CoreML.framework */; };
+		DE038F03615E4DFDE0C61A1D /* CatOverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 369464C36128A3C9F5DA6347 /* CatOverlayController.swift */; };
+		F6E0CFE63F3A8138FB90C479 /* MenuBarPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CB36F8791A9B16349E3917F /* MenuBarPopoverView.swift */; };
+		FC85ECE850FC0630C27C3592 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ABA4AF4A992ACE570360B84 /* AppState.swift */; };
+		FD039711C510FBE90D84FD9E /* ReminderEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2096BA0E3D98FE5A07D752AF /* ReminderEngine.swift */; };
+		FDFB54689DAB8CE1BDFFCB4C /* PoseDetectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D0388FCC5A9DB2C828C6E84 /* PoseDetectionEngine.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B86B40BF674F5EF69255042E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 409FC5BC7E13541E54DC83BA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A21E5D4682A16F04D5A6A3C;
+			remoteInfo = HydrationCat;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1F3F75393682B445E20A11E0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		20371A531E9B98F454EE6B66 /* PoseKeypoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseKeypoints.swift; sourceTree = "<group>"; };
+		2096BA0E3D98FE5A07D752AF /* ReminderEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderEngine.swift; sourceTree = "<group>"; };
+		21EE8D227C2CB1A5D2B88AA9 /* DrinkEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrinkEvent.swift; sourceTree = "<group>"; };
+		2A712A6BEBAAEBC1A672414B /* HydrationCat.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HydrationCat.entitlements; sourceTree = "<group>"; };
+		2CA9578B556F365A0EB801A5 /* DailyGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyGoal.swift; sourceTree = "<group>"; };
+		2D0388FCC5A9DB2C828C6E84 /* PoseDetectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseDetectionEngine.swift; sourceTree = "<group>"; };
+		32CDE85741FE409A5618DEC1 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		369464C36128A3C9F5DA6347 /* CatOverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatOverlayController.swift; sourceTree = "<group>"; };
+		431B6B7F6EBED649BD752190 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		4AAB330B419B316547213026 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		4CB36F8791A9B16349E3917F /* MenuBarPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPopoverView.swift; sourceTree = "<group>"; };
+		51B1CD8265CF444CEE770F60 /* HourlyHeatmap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HourlyHeatmap.swift; sourceTree = "<group>"; };
+		576BD7AFD837F421A9DAB5D1 /* StreakCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCard.swift; sourceTree = "<group>"; };
+		67ED36A54C0573DE2C6A6B1E /* CatSpriteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatSpriteView.swift; sourceTree = "<group>"; };
+		6BE26B8F711DF027701795AF /* HydrationCatTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HydrationCatTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7ABA4AF4A992ACE570360B84 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		7DFA51C95BC7B9E8BDA9EC9B /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		7E870081638AC6F27394CA35 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8E0AE242E6F46E8A6D7C5433 /* DrinkClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrinkClassifier.swift; sourceTree = "<group>"; };
+		94D9E53CEA42A65FFB8A75DA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		99B8ABDFC4E9140DC149DF80 /* HydrationCatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydrationCatApp.swift; sourceTree = "<group>"; };
+		9B243E4FD3C433FBABE021E8 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		9B86514A4194CAF0DC4F2E93 /* HydrationStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydrationStoreTests.swift; sourceTree = "<group>"; };
+		B4B76B711B150D48582B7D98 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
+		C019C66A2F7B87321B920C04 /* CoreML.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreML.framework; path = System/Library/Frameworks/CoreML.framework; sourceTree = SDKROOT; };
+		C097A91A49ED83AD2F4733A4 /* CloudKitSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKitSync.swift; sourceTree = "<group>"; };
+		C81035A384F6C264B7524B1C /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		C8C36B6B6533A157B8E87C37 /* WeeklyTrendChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyTrendChart.swift; sourceTree = "<group>"; };
+		D7BC8B61A6AE74E86758168A /* PowerMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerMonitor.swift; sourceTree = "<group>"; };
+		DDA908E226DC44E3D272C05D /* CameraPermissionHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPermissionHelper.swift; sourceTree = "<group>"; };
+		E5C5F3643488F18C44C30F1C /* PermissionDeniedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionDeniedView.swift; sourceTree = "<group>"; };
+		E6179BC91381044AAA5A9FB1 /* CatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatViewModel.swift; sourceTree = "<group>"; };
+		E6B2A11F47FA632626957D4F /* DailyBarChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyBarChart.swift; sourceTree = "<group>"; };
+		E6C41A37C558399AEAB5B191 /* MenuBarStatusLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarStatusLabel.swift; sourceTree = "<group>"; };
+		E8A74EE2CC7E8E90BD165C09 /* DataExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExporter.swift; sourceTree = "<group>"; };
+		EAE97D497F99E19B8BCB0D1C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		EDE7AC77A6E6280EBE191935 /* DrinkClassifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrinkClassifierTests.swift; sourceTree = "<group>"; };
+		EFFD965E7D559B2FE125A9EB /* CameraStatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraStatusBadge.swift; sourceTree = "<group>"; };
+		F06FD24AD53CC98465ECDBB5 /* Charts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Charts.framework; path = System/Library/Frameworks/Charts.framework; sourceTree = SDKROOT; };
+		F6FB691B574639DD4D7EADAA /* HydrationCat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HydrationCat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F88D5CBA935701206507B4E7 /* PresenceDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresenceDetector.swift; sourceTree = "<group>"; };
+		FB407BDCAD356E89F0ACB7BA /* HydrationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydrationStore.swift; sourceTree = "<group>"; };
+		FC54331736BA72FF7873F20D /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		621F1E08923484BAFBAD2CF2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D270F55DC13A045589F6D8AA /* CoreML.framework in Frameworks */,
+				08D4574D2F08CD7A4809CCB8 /* Vision.framework in Frameworks */,
+				0D0EC9A4B714764582A0954F /* AVFoundation.framework in Frameworks */,
+				7CDCE1D58175E0BEE47825CD /* Charts.framework in Frameworks */,
+				047AFCDBD0A61DEEF4813D13 /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1F8A434C376F07CA4EE94600 = {
+			isa = PBXGroup;
+			children = (
+				9AE34F0B7BF1160798C124E2 /* HydrationCat */,
+				ECC9B6A4046E5D094A89B7FA /* HydrationCatTests */,
+				EA94F29B74E65E5780C2F60D /* Frameworks */,
+				BC13E00D4F59A48199C17C5F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3505A2958B30E913FB68BB50 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EFFD965E7D559B2FE125A9EB /* CameraStatusBadge.swift */,
+				67ED36A54C0573DE2C6A6B1E /* CatSpriteView.swift */,
+				32CDE85741FE409A5618DEC1 /* DashboardView.swift */,
+				4CB36F8791A9B16349E3917F /* MenuBarPopoverView.swift */,
+				E6C41A37C558399AEAB5B191 /* MenuBarStatusLabel.swift */,
+				4AAB330B419B316547213026 /* OnboardingView.swift */,
+				E5C5F3643488F18C44C30F1C /* PermissionDeniedView.swift */,
+				EAE97D497F99E19B8BCB0D1C /* SettingsView.swift */,
+				A22AB56DA936FC911325F5B2 /* Charts */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5C65FAD7E7A06F9FB8EE712E /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				DDA908E226DC44E3D272C05D /* CameraPermissionHelper.swift */,
+				7DFA51C95BC7B9E8BDA9EC9B /* CameraService.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		7A386D7D8E16A334F0123403 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2CA9578B556F365A0EB801A5 /* DailyGoal.swift */,
+				21EE8D227C2CB1A5D2B88AA9 /* DrinkEvent.swift */,
+				C81035A384F6C264B7524B1C /* UserProfile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8DEB46BDC7838D56EFCA61CF /* Vision */ = {
+			isa = PBXGroup;
+			children = (
+				8E0AE242E6F46E8A6D7C5433 /* DrinkClassifier.swift */,
+				2D0388FCC5A9DB2C828C6E84 /* PoseDetectionEngine.swift */,
+				20371A531E9B98F454EE6B66 /* PoseKeypoints.swift */,
+				F88D5CBA935701206507B4E7 /* PresenceDetector.swift */,
+			);
+			path = Vision;
+			sourceTree = "<group>";
+		};
+		9AE34F0B7BF1160798C124E2 /* HydrationCat */ = {
+			isa = PBXGroup;
+			children = (
+				2A712A6BEBAAEBC1A672414B /* HydrationCat.entitlements */,
+				99B8ABDFC4E9140DC149DF80 /* HydrationCatApp.swift */,
+				7E870081638AC6F27394CA35 /* Info.plist */,
+				1F3F75393682B445E20A11E0 /* PrivacyInfo.xcprivacy */,
+				C63BF1EB23591757B0A0FCA5 /* App */,
+				7A386D7D8E16A334F0123403 /* Models */,
+				E4EF0E673B84759F4642CC63 /* Resources */,
+				A10AEE4278F42EAE8CBD3AC0 /* Services */,
+				3505A2958B30E913FB68BB50 /* Views */,
+			);
+			path = HydrationCat;
+			sourceTree = "<group>";
+		};
+		A10AEE4278F42EAE8CBD3AC0 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				369464C36128A3C9F5DA6347 /* CatOverlayController.swift */,
+				E6179BC91381044AAA5A9FB1 /* CatViewModel.swift */,
+				C097A91A49ED83AD2F4733A4 /* CloudKitSync.swift */,
+				E8A74EE2CC7E8E90BD165C09 /* DataExporter.swift */,
+				FB407BDCAD356E89F0ACB7BA /* HydrationStore.swift */,
+				D7BC8B61A6AE74E86758168A /* PowerMonitor.swift */,
+				2096BA0E3D98FE5A07D752AF /* ReminderEngine.swift */,
+				5C65FAD7E7A06F9FB8EE712E /* Camera */,
+				8DEB46BDC7838D56EFCA61CF /* Vision */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A22AB56DA936FC911325F5B2 /* Charts */ = {
+			isa = PBXGroup;
+			children = (
+				E6B2A11F47FA632626957D4F /* DailyBarChart.swift */,
+				51B1CD8265CF444CEE770F60 /* HourlyHeatmap.swift */,
+				576BD7AFD837F421A9DAB5D1 /* StreakCard.swift */,
+				C8C36B6B6533A157B8E87C37 /* WeeklyTrendChart.swift */,
+			);
+			path = Charts;
+			sourceTree = "<group>";
+		};
+		BC13E00D4F59A48199C17C5F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F6FB691B574639DD4D7EADAA /* HydrationCat.app */,
+				6BE26B8F711DF027701795AF /* HydrationCatTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C63BF1EB23591757B0A0FCA5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				431B6B7F6EBED649BD752190 /* AppDelegate.swift */,
+				7ABA4AF4A992ACE570360B84 /* AppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E4EF0E673B84759F4642CC63 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				94D9E53CEA42A65FFB8A75DA /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EA94F29B74E65E5780C2F60D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9B243E4FD3C433FBABE021E8 /* AVFoundation.framework */,
+				F06FD24AD53CC98465ECDBB5 /* Charts.framework */,
+				C019C66A2F7B87321B920C04 /* CoreML.framework */,
+				FC54331736BA72FF7873F20D /* IOKit.framework */,
+				B4B76B711B150D48582B7D98 /* Vision.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		ECC9B6A4046E5D094A89B7FA /* HydrationCatTests */ = {
+			isa = PBXGroup;
+			children = (
+				EDE7AC77A6E6280EBE191935 /* DrinkClassifierTests.swift */,
+				9B86514A4194CAF0DC4F2E93 /* HydrationStoreTests.swift */,
+			);
+			path = HydrationCatTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3A21E5D4682A16F04D5A6A3C /* HydrationCat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5921E81167A4B315A55612A2 /* Build configuration list for PBXNativeTarget "HydrationCat" */;
+			buildPhases = (
+				C62D679C77CF846E9CD44074 /* Sources */,
+				62D4F77E96A2C560E592C3AE /* Resources */,
+				621F1E08923484BAFBAD2CF2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HydrationCat;
+			packageProductDependencies = (
+			);
+			productName = HydrationCat;
+			productReference = F6FB691B574639DD4D7EADAA /* HydrationCat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A5DE0BFD350D9A656785D9F7 /* HydrationCatTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 440FD97809BB312ABCC5D0CD /* Build configuration list for PBXNativeTarget "HydrationCatTests" */;
+			buildPhases = (
+				9B3687BFB11593038DED6BD8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4E5D3326ADC3A573E26CE0E2 /* PBXTargetDependency */,
+			);
+			name = HydrationCatTests;
+			packageProductDependencies = (
+			);
+			productName = HydrationCatTests;
+			productReference = 6BE26B8F711DF027701795AF /* HydrationCatTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		409FC5BC7E13541E54DC83BA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3A21E5D4682A16F04D5A6A3C = {
+						ProvisioningStyle = Automatic;
+					};
+					A5DE0BFD350D9A656785D9F7 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 894EDDCB4EB9419E1572FD45 /* Build configuration list for PBXProject "HydrationCat" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1F8A434C376F07CA4EE94600;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BC13E00D4F59A48199C17C5F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3A21E5D4682A16F04D5A6A3C /* HydrationCat */,
+				A5DE0BFD350D9A656785D9F7 /* HydrationCatTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		62D4F77E96A2C560E592C3AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7117E5A0168679E819C08F1F /* Assets.xcassets in Resources */,
+				3F6AC70E771B3B76720F3BDD /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9B3687BFB11593038DED6BD8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B26AF507E02837FDD255A95 /* DrinkClassifierTests.swift in Sources */,
+				AC8217C5C0A7D4F2634B2323 /* HydrationStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C62D679C77CF846E9CD44074 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AE8587A62251F525A8DA908 /* AppDelegate.swift in Sources */,
+				FC85ECE850FC0630C27C3592 /* AppState.swift in Sources */,
+				1B66CF4E8E1CD1E17B1744D4 /* CameraPermissionHelper.swift in Sources */,
+				5CCC65890CC6714B83A472F0 /* CameraService.swift in Sources */,
+				3C357EDC7EF0BE176E0B9BDF /* CameraStatusBadge.swift in Sources */,
+				DE038F03615E4DFDE0C61A1D /* CatOverlayController.swift in Sources */,
+				CD79A9C299F5F4E68CCCC562 /* CatSpriteView.swift in Sources */,
+				1B3FFE3713408008DB0D41E3 /* CatViewModel.swift in Sources */,
+				CAF6D2842FF033ADAC0B325E /* CloudKitSync.swift in Sources */,
+				4AD40E1831C61F879185E1D0 /* DailyBarChart.swift in Sources */,
+				67CBFCC54C394B8DD89B2636 /* DailyGoal.swift in Sources */,
+				D1A6AECC5F814994AE3169B8 /* DashboardView.swift in Sources */,
+				028CD656C33B67FDC12513F5 /* DataExporter.swift in Sources */,
+				4C331D3B53723B73A67E0ECE /* DrinkClassifier.swift in Sources */,
+				C9BC83C6A32EFCCDFE80D550 /* DrinkEvent.swift in Sources */,
+				4D8BA2312B06334A7A1F91E9 /* HourlyHeatmap.swift in Sources */,
+				67E988EED8F02E390CFB0357 /* HydrationCatApp.swift in Sources */,
+				A1C7CCD1F612B0DC2EB7E60C /* HydrationStore.swift in Sources */,
+				F6E0CFE63F3A8138FB90C479 /* MenuBarPopoverView.swift in Sources */,
+				62327720BC8C6C90AB96AFD6 /* MenuBarStatusLabel.swift in Sources */,
+				38E061BC27E84DF3FA26C7A4 /* OnboardingView.swift in Sources */,
+				23C99A0CF8AF5DEE60F13EB9 /* PermissionDeniedView.swift in Sources */,
+				FDFB54689DAB8CE1BDFFCB4C /* PoseDetectionEngine.swift in Sources */,
+				4DA53F2AA4B8525CC5C17863 /* PoseKeypoints.swift in Sources */,
+				814925A9D4C7E65EC90B5DC2 /* PowerMonitor.swift in Sources */,
+				9ED4200AF358BB4F180F128B /* PresenceDetector.swift in Sources */,
+				FD039711C510FBE90D84FD9E /* ReminderEngine.swift in Sources */,
+				28B66632CAF559DC35C67259 /* SettingsView.swift in Sources */,
+				10455495F67690DFE861A44F /* StreakCard.swift in Sources */,
+				2BFA9779721268D0149F6DE0 /* UserProfile.swift in Sources */,
+				BC4E11A3A88B0AB6DBE5E34A /* WeeklyTrendChart.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4E5D3326ADC3A573E26CE0E2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A21E5D4682A16F04D5A6A3C /* HydrationCat */;
+			targetProxy = B86B40BF674F5EF69255042E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1C8DBB5A8CFF32967B0D7600 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A9C029134B21D4A5F1AEEE46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.hydrationcat.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HydrationCat.app/Contents/MacOS/HydrationCat";
+			};
+			name = Debug;
+		};
+		C19DE22B271801952A79A0AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F0FE846894287406DEE3D8C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.hydrationcat.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HydrationCat.app/Contents/MacOS/HydrationCat";
+			};
+			name = Release;
+		};
+		F521DA3F8C336AF9E60F4AA0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HydrationCat/HydrationCat.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = YES;
+				INFOPLIST_FILE = HydrationCat/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.hydrationcat;
+				PRODUCT_NAME = HydrationCat;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		FACCDFAFB82ACC7F9AF0C082 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HydrationCat/HydrationCat.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = YES;
+				INFOPLIST_FILE = HydrationCat/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.hydrationcat;
+				PRODUCT_NAME = HydrationCat;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		440FD97809BB312ABCC5D0CD /* Build configuration list for PBXNativeTarget "HydrationCatTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9C029134B21D4A5F1AEEE46 /* Debug */,
+				F0FE846894287406DEE3D8C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5921E81167A4B315A55612A2 /* Build configuration list for PBXNativeTarget "HydrationCat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F521DA3F8C336AF9E60F4AA0 /* Debug */,
+				FACCDFAFB82ACC7F9AF0C082 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		894EDDCB4EB9419E1572FD45 /* Build configuration list for PBXProject "HydrationCat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C19DE22B271801952A79A0AD /* Debug */,
+				1C8DBB5A8CFF32967B0D7600 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 409FC5BC7E13541E54DC83BA /* Project object */;
+}
