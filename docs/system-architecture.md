@@ -2,7 +2,7 @@
 
 Native macOS water intake tracker with real-time pose detection via webcam + vision overlay. Detects drinking gestures, sends CloudKit-synced notifications, and displays habit insights.
 
-**Status:** Phase 2 & 3 complete. Build clean, 10/10 tests passing.
+**Status:** Phase 2 & 3 complete. 15 unit tests.
 
 ## Architecture Overview
 
@@ -182,7 +182,7 @@ Two tabs:
 
 ## Testing
 
-**Test Coverage:** 10/10 tests passing
+**Test Coverage:** 15 unit tests
 - DrinkClassifierTests: State transitions, threshold edge cases
 - PoseKeypointsTests: Ratio computation
 - Additional: CameraService, PowerMonitor, CloudKitSync

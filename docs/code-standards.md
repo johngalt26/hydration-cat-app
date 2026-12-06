@@ -296,7 +296,7 @@ xcodebuild test -scheme HydrationCat
 
 **Success Criteria:**
 - 0 errors, 0 warnings
-- 10/10 tests passing
+- 15 unit tests
 - Code coverage ≥80% (critical paths)
 
 ### Code Review Checklist

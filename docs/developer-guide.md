@@ -264,7 +264,7 @@ log stream --predicate 'eventMessage contains "CloudKit"' --level debug
 
 Before committing:
 
-- [ ] `xcodebuild test` passes (10/10 tests)
+- [ ] `xcodebuild test` passes (15 unit tests)
 - [ ] No compiler warnings
 - [ ] Camera permission works (first run + deny + re-allow)
 - [ ] Drink detection triggers on test video
@@ -328,9 +328,9 @@ open HydrationCat.xcodeproj
 ### Issue: False drink detections (arm raised non-drinking)
 **Fix:** Lower `ratioThreshold` to 0.35, or increase `sustainedSeconds` to 2.0
 
-## Deployment Checklist
+## Optional App Store distribution
 
-Before App Store submission:
+If you submit your own build to the App Store:
 
 - [ ] Increment build number in Xcode
 - [ ] Update version string in Info.plist

@@ -59,7 +59,7 @@ Welcome to the Hydration Cat project documentation. This is your reference for a
 | Metric | Value | Status |
 |--------|-------|--------|
 | **Build Status** | Clean (0 errors, 0 warnings) | ✓ Passing |
-| **Test Coverage** | 10/10 tests | ✓ Passing |
+| **Test Coverage** | 15 unit tests | ✓ Passing |
 | **Frame Latency** | <115ms (per frame @ 5fps) | ✓ On budget |
 | **Memory Footprint** | <150MB idle | ✓ Acceptable |
 | **Power Savings** | 30% in low-power mode | ✓ Verified |
@@ -141,7 +141,6 @@ Welcome to the Hydration Cat project documentation. This is your reference for a
 - [x] No data loss in extended battery test
 - [x] Menu bar icon appears within 5s of launch
 
-**Ready for App Store submission.**
 
 ## Common Questions
 
@@ -214,5 +213,5 @@ docs/
 ---
 
 **Project Status:** MVP Complete ✓  
-**Build State:** Clean, 10/10 tests passing ✓  
+**Build State:** 15 unit tests  
 **Ready to Ship:** Yes ✓

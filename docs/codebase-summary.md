@@ -2,7 +2,7 @@
 
 **Project:** Hydration Cat — Native macOS water tracker with AI pose detection  
 **Status:** MVP Complete (Phases 1–3)  
-**Build:** Clean, 10/10 tests passing  
+**Build:** 15 unit tests  
 **Language:** Swift 5.9+ with SwiftUI  
 **Target:** macOS 14+ (Sonoma)
 
@@ -12,7 +12,7 @@
 |--------|-------|
 | Total Files | ~40 Swift files + 1 Xcode project |
 | Main Code | ~3,500 LOC (Swift) |
-| Tests | 2 test files, 10 test cases |
+| Tests | 2 test files, 15 test cases |
 | Key Dependencies | SwiftUI, SwiftData, Vision, AVFoundation |
 | Privacy Manifest | PrivacyInfo.xcprivacy |
 | CloudKit Container | `iCloud.com.example.hydrationcat` |
@@ -44,9 +44,9 @@
 | Service | LOC | Purpose |
 |---------|-----|---------|
 | **CameraService.swift** | 111 | AVFoundation webcam capture, 640×480 @ 5fps, permission handling, FPS control |
-| **CameraPermissionHelper.swift** | TBD | Async permission request wrapper |
+| **CameraPermissionHelper.swift** | 28 | Async permission request wrapper |
 | **PoseDetectionEngine.swift** | 45 | Vision VNDetectHumanBodyPoseRequest (every frame) + VNDetectFaceRectanglesRequest (every 150 frames) |
-| **PoseKeypoints.swift** | TBD | Wraps VNRecognizedPointObservation, computes wrist-to-nose ratio heuristic |
+| **PoseKeypoints.swift** | 64 | Wraps VNRecognizedPointObservation, computes wrist-to-nose ratio heuristic |
 | **DrinkClassifier.swift** | 50 | State machine: IDLE → CANDIDATE → COOLDOWN, fires drink event on sustained ratio < 0.4 for 1.5s |
 | **PresenceDetector.swift** | 20 | Tracks present/absent state from face detection, pauses reminders on absence |
 
@@ -120,9 +120,9 @@
 | Test File | Coverage |
 |-----------|----------|
 | **DrinkClassifierTests.swift** | State transitions (IDLE→CANDIDATE→COOLDOWN), threshold edge cases, reset logic |
-| **{TBD}Tests.swift** | Additional tests (9 more cases, 10/10 passing) |
+| **HydrationStoreTests.swift** | In-memory SwiftData: add drink, profile/goal, progress clamp, default volume |
 
-**Test Status:** 10/10 passing ✓
+**Test Status:** 15 unit tests (10 classifier + 5 store)
 
 ## Key Algorithms & Heuristics
 
@@ -219,25 +219,12 @@ xcodebuild test -scheme HydrationCat
 5. **Sparse Presence:** ~30s delay before reminders pause after user leaves
 6. **macOS Only:** No iOS/watchOS (out of scope)
 
-## Deployment Path
+## What's in this snapshot
 
-1. ✓ Code complete, builds clean
-2. ✓ Tests passing (10/10)
-3. ✓ Privacy manifest accurate
-4. ✓ CloudKit provisioned
-5. Pending: Code signing (requires Apple developer account)
-6. Pending: App Store submission (metadata, screenshots, pricing)
-7. Pending: TestFlight beta distribution
-
-## File Statistics (from repomix)
-
-**Top 5 Files by Token Count:**
-1. HydrationCat.xcodeproj/project.pbxproj (11,558 tokens, 32.5%)
-2. HydrationCat/Services/HydrationStore.swift (1,794 tokens)
-3. HydrationCat/Views/DashboardView.swift (1,462 tokens)
-4. HydrationCatTests/DrinkClassifierTests.swift (1,287 tokens)
-
-**Total Codebase:** ~35KB compressed (repomix-output.xml)
+- Code complete; open `HydrationCat.xcodeproj` in Xcode to build
+- 15 unit tests (`DrinkClassifierTests` and `HydrationStoreTests`)
+- Privacy manifest included
+- CloudKit is optional: set your own container ID and signing team, or run local-only
 
 ## Related Documentation
 

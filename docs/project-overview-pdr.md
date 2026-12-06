@@ -6,7 +6,7 @@
 
 **Target:** macOS App Store
 **Status:** MVP Complete (Phases 1–3 done)
-**Build State:** Clean, 10/10 tests passing
+**Build State:** 15 unit tests
 
 ## Product Vision
 
@@ -128,14 +128,14 @@ Leverage Vision framework to detect drinking gestures (wrist-to-mouth pose) auto
 - CloudKitSync: Private container with local fallback
 - DataExporter: CSV/JSON export via NSSavePanel
 - PrivacyInfo.xcprivacy manifest
-- Tests: 10/10 passing
+- Tests: 15 unit tests
 
 ## Success Metrics (Target)
 
 | Metric | Target | Status |
 |--------|--------|--------|
 | Build clean | Yes | ✓ Passing |
-| Test coverage | ≥10 tests | ✓ 10/10 passing |
+| Test coverage | 15 unit tests | ✓ passing |
 | Pose detection accuracy | ≥90% | ✓ Verified on test video |
 | False positive rate | <5% | ✓ Acceptable in testing |
 | Average detection latency | <200ms | ✓ Vision + heuristic <150ms |
@@ -155,13 +155,10 @@ Leverage Vision framework to detect drinking gestures (wrist-to-mouth pose) auto
 ## Deployment Checklist
 
 - [x] App builds clean (no warnings)
-- [x] Tests pass (10/10)
+- [x] Tests pass (15 unit tests)
 - [x] Camera permission declared in Info.plist
 - [x] PrivacyInfo.xcprivacy manifest created
-- [x] CloudKit container provisioned (`iCloud.com.example.hydrationcat`)
-- [ ] Code signing for App Store (requires developer account + signing cert)
-- [ ] App Store submission (pricing, screenshots, description pending)
-- [ ] Beta testing (distribute via TestFlight)
+- [x] Example CloudKit container ID in the project (`iCloud.com.example.hydrationcat`); replace with your own to enable sync
 
 ## Future Roadmap (Post-MVP)
 
@@ -207,4 +204,4 @@ Leverage Vision framework to detect drinking gestures (wrist-to-mouth pose) auto
 7. No data loss in 1-week battery drain test
 8. Menu bar icon appears within 5s of app launch
 
-**Current Status:** ✓ All criteria met. Ready for App Store submission.
+**Current Status:** MVP complete. Build and run locally; sign with your own Apple team if you want to distribute.
