@@ -1,17 +1,17 @@
 # Codebase Summary
 
 **Project:** Hydration Cat — Native macOS water tracker with AI pose detection  
-**Status:** MVP Complete (Phases 1–3)  
+**Status:** MVP code complete (Phases 1–3) for local build & run  
 **Build:** 15 unit tests  
-**Language:** Swift 5.9+ with SwiftUI  
+**Language:** Swift 6 (`SWIFT_VERSION: "6.0"` in project.yml) with SwiftUI  
 **Target:** macOS 14+ (Sonoma)
 
 ## Quick Facts
 
 | Metric | Value |
 |--------|-------|
-| Total Files | ~40 Swift files + 1 Xcode project |
-| Main Code | ~3,500 LOC (Swift) |
+| Total Files | 33 Swift files (31 app + 2 test) + 1 Xcode project |
+| Main Code | ~2,200 lines (app Swift files, incl. comments/blank lines) |
 | Tests | 2 test files, 15 test cases |
 | Key Dependencies | SwiftUI, SwiftData, Vision, AVFoundation |
 | Privacy Manifest | PrivacyInfo.xcprivacy |
@@ -43,12 +43,12 @@
 
 | Service | LOC | Purpose |
 |---------|-----|---------|
-| **CameraService.swift** | 111 | AVFoundation webcam capture, 640×480 @ 5fps, permission handling, FPS control |
+| **CameraService.swift** | 113 | AVFoundation webcam capture, 640×480 @ 5fps, permission handling, FPS control |
 | **CameraPermissionHelper.swift** | 28 | Async permission request wrapper |
-| **PoseDetectionEngine.swift** | 45 | Vision VNDetectHumanBodyPoseRequest (every frame) + VNDetectFaceRectanglesRequest (every 150 frames) |
+| **PoseDetectionEngine.swift** | 44 | Vision VNDetectHumanBodyPoseRequest (every frame) + VNDetectFaceRectanglesRequest (every 150 frames) |
 | **PoseKeypoints.swift** | 64 | Wraps VNRecognizedPointObservation, computes wrist-to-nose ratio heuristic |
 | **DrinkClassifier.swift** | 50 | State machine: IDLE → CANDIDATE → COOLDOWN, fires drink event on sustained ratio < 0.4 for 1.5s |
-| **PresenceDetector.swift** | 20 | Tracks present/absent state from face detection, pauses reminders on absence |
+| **PresenceDetector.swift** | 19 | Tracks present/absent state from face detection, pauses reminders on absence |
 
 ### Power & Monitoring
 
@@ -160,7 +160,7 @@ Checked every 60s via Timer.
 ## Configuration & Deployment
 
 ### Privacy Manifest
-**File:** `Resources/PrivacyInfo.xcprivacy`
+**File:** `HydrationCat/PrivacyInfo.xcprivacy`
 - Declares camera access
 - Declares Vision face detection API
 
@@ -198,17 +198,19 @@ xcodebuild test -scheme HydrationCat
 
 ## Performance Targets
 
-| Operation | Budget | Status |
-|-----------|--------|--------|
-| Frame capture | <10ms | ✓ AVFoundation optimized |
-| Pose detection | <100ms | ✓ Vision framework <150ms actual |
-| State machine | <1ms | ✓ Simple enum switch |
-| UI re-render | <16ms | ✓ SwiftUI efficient |
-| **Total per frame** | **<115ms** | **✓ Meets 5fps budget** |
+Design budgets only; no measurements or benchmark fixtures are included in this repo.
 
-**Memory footprint:** <150MB idle, <250MB peak
+| Operation | Budget |
+|-----------|--------|
+| Frame capture | <10ms |
+| Pose detection | <100ms |
+| State machine | <1ms |
+| UI re-render | <16ms |
+| **Total per frame** | **<115ms** (fits a 200ms 5fps budget) |
 
-**Battery savings:** ~30% in low-power mode vs baseline 5fps
+**Memory footprint (target):** <150MB idle, <250MB peak
+
+**Battery savings (target):** ~30% in low-power mode vs baseline 5fps
 
 ## Known Limitations
 
@@ -257,4 +259,4 @@ xcodebuild test -scheme HydrationCat
 
 ---
 
-**Last Updated:** 2026-05-05 (Phase 3 complete)
+**Last Updated:** 2026-12 (file counts and Swift version re-checked against the repo)

@@ -203,7 +203,7 @@ classifier.evaluate(keypoints: kp)
 - Pose detection: <100ms
 - Heuristic (ratio): <1ms
 - Classifier state machine: <1ms
-- **Total per frame:** <115ms (well under 200ms 5fps budget)
+- **Total per frame:** <115ms target (fits the 200ms 5fps budget; not benchmarked in this repo)
 
 ### Memory Bounds
 - CVPixelBuffer reused by AVFoundation (no copy)

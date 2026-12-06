@@ -6,8 +6,8 @@ Quick reference for common development tasks.
 
 ### Prerequisites
 - **macOS:** 14+ (Sonoma+)
-- **Xcode:** 15.0+
-- **Swift:** 5.9+
+- **Xcode:** 16.0+ (required for Swift 6)
+- **Swift:** 6 (project.yml sets `SWIFT_VERSION: "6.0"`)
 
 ### Clone & Build
 ```bash

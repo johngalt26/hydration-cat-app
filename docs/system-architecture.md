@@ -183,17 +183,16 @@ Two tabs:
 ## Testing
 
 **Test Coverage:** 15 unit tests
-- DrinkClassifierTests: State transitions, threshold edge cases
-- PoseKeypointsTests: Ratio computation
-- Additional: CameraService, PowerMonitor, CloudKitSync
+- `DrinkClassifierTests` (10): state transitions, threshold edge cases, cooldown/reset, and pose-ratio checks (shoulder width, closer-wrist ratio, keypoint validity)
+- `HydrationStoreTests` (5): in-memory SwiftData — add drink, profile/goal, progress clamp, default volume
 
-All tests in `HydrationCatTests/`.
+Both files live in `HydrationCatTests/`. There are no tests for CameraService, PowerMonitor, or CloudKitSync.
 
 ## Deployment
 
 **Target:** macOS 14+ (Sonoma+)
 **Build:** XCProject with target "HydrationCat"
-**Code Signing:** Required for App Store + camera entitlements
+**Code Signing:** Bundle ID (`com.example.hydrationcat`) and iCloud container are placeholders. Sign with your own team for local runs with camera entitlements; App Store distribution is optional and not set up in this repo
 
 Build clean via Xcode or:
 ```bash

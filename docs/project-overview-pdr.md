@@ -4,8 +4,8 @@
 
 **Hydration Cat** is a native macOS water intake tracker that uses AI-powered pose detection to automatically recognize drinking gestures via the built-in webcam. The app displays habit analytics, sends smart reminders, and syncs data via CloudKit for cross-device continuity.
 
-**Target:** macOS App Store
-**Status:** MVP Complete (Phases 1–3 done)
+**Target:** macOS App Store (product intent)
+**Status:** MVP code complete (Phases 1–3) for local build & run. Not an App Store submission package: bundle ID and iCloud container are placeholders, and signing is up to whoever builds it.
 **Build State:** 15 unit tests
 
 ## Product Vision
@@ -35,7 +35,7 @@ Leverage Vision framework to detect drinking gestures (wrist-to-mouth pose) auto
 ### FR2: Drink Detection
 - **Requirement:** Recognize drinking gesture when wrist-to-nose distance ratio < 0.4 sustained ≥ 1.5s
 - **Acceptance:** State machine (IDLE → CANDIDATE → COOLDOWN) with 180s cooldown between detections
-- **Success Metric:** ≥90% true positive rate on test video, <5% false positives
+- **Success Metric (target):** ≥90% true positive rate, <5% false positives (no evaluation video or data in this repo)
 
 ### FR3: Presence Awareness
 - **Requirement:** Detect face presence via sparse face detection (~30s intervals)
@@ -60,7 +60,7 @@ Leverage Vision framework to detect drinking gestures (wrist-to-mouth pose) auto
 ### FR7: Power Awareness
 - **Requirement:** Throttle camera FPS based on battery state
 - **Acceptance:** 5fps (normal), 1fps (low <20%), 0fps (critical <10%), 5fps (AC)
-- **Success Metric:** 30% battery savings in low-power mode vs baseline
+- **Success Metric (target):** ~30% battery savings in low-power mode vs baseline
 
 ### FR8: Cross-Device Sync
 - **Requirement:** Optional CloudKit sync to private container
@@ -132,16 +132,18 @@ Leverage Vision framework to detect drinking gestures (wrist-to-mouth pose) auto
 
 ## Success Metrics (Target)
 
+These are design targets. Apart from the unit test count, none of them is backed by recorded measurements or fixtures in this repo.
+
 | Metric | Target | Status |
 |--------|--------|--------|
-| Build clean | Yes | ✓ Passing |
-| Test coverage | 15 unit tests | ✓ passing |
-| Pose detection accuracy | ≥90% | ✓ Verified on test video |
-| False positive rate | <5% | ✓ Acceptable in testing |
-| Average detection latency | <200ms | ✓ Vision + heuristic <150ms |
-| Battery life (low power) | +30% vs baseline | ✓ Verified in testing |
-| CloudKit sync fidelity | 100% | ✓ No data loss observed |
-| First-run setup time | <2 min | ✓ Onboarding flow <1 min |
+| Build clean | Yes | Builds in Xcode (verify locally) |
+| Unit tests | 15 (10 DrinkClassifier + 5 HydrationStore) | In repo |
+| Pose detection accuracy | ≥90% | Target — not measured |
+| False positive rate | <5% | Target — not measured |
+| Average detection latency | <200ms | Target — not measured |
+| Battery life (low power) | +30% vs baseline | Target — not measured |
+| CloudKit sync fidelity | 100% | Target — CloudKit optional, not provisioned here |
+| First-run setup time | <2 min | Target |
 
 ## Known Limitations
 
@@ -154,30 +156,31 @@ Leverage Vision framework to detect drinking gestures (wrist-to-mouth pose) auto
 
 ## Deployment Checklist
 
-- [x] App builds clean (no warnings)
-- [x] Tests pass (15 unit tests)
+- [ ] App builds clean (no warnings) — verify on your machine
+- [ ] Tests pass (15 unit tests) — verify on your machine
+- [ ] Replace placeholder bundle ID (`com.example.hydrationcat`) and set your own signing team
 - [x] Camera permission declared in Info.plist
 - [x] PrivacyInfo.xcprivacy manifest created
 - [x] Example CloudKit container ID in the project (`iCloud.com.example.hydrationcat`); replace with your own to enable sync
 
 ## Future Roadmap (Post-MVP)
 
-### Phase 4: Intelligence (Estimated Q3 2026)
+### Phase 4: Intelligence (future / unscheduled)
 - Predict hydration needs based on activity level
 - Recommend optimal reminder times
 - Export insights (dehydration risk scores)
 
-### Phase 5: Integrations (Estimated Q3 2026)
+### Phase 5: Integrations (future / unscheduled)
 - Apple Health framework integration
 - Healthkit water data export
 - Calendar availability awareness
 
-### Phase 6: Wearable Support (Estimated Q4 2026)
+### Phase 6: Wearable Support (future / unscheduled)
 - watchOS companion app + WatchKit
 - Quick drink logging from watch
 - Watch-to-phone sync via CloudKit
 
-### Phase 7: Community & Insights (Estimated 2027)
+### Phase 7: Community & Insights (future / unscheduled)
 - Anonymous aggregated stats
 - Leaderboards (opt-in)
 - Hydration challenge events
@@ -196,12 +199,12 @@ Leverage Vision framework to detect drinking gestures (wrist-to-mouth pose) auto
 ## Acceptance Criteria for Shipping
 
 1. Build compiles without errors/warnings
-2. All 10 tests passing
+2. All 15 unit tests passing
 3. Manual QA: drink detection works on 3+ lighting conditions
-4. Manual QA: CloudKit sync works with at least 1 test iCloud account
+4. Manual QA (optional): CloudKit sync works with your own iCloud container, or local-only fallback works
 5. Privacy manifest accurate (no undeclared API usage)
 6. No crash on camera permission denial
 7. No data loss in 1-week battery drain test
 8. Menu bar icon appears within 5s of app launch
 
-**Current Status:** MVP complete. Build and run locally; sign with your own Apple team if you want to distribute.
+**Current Status:** MVP code complete; the criteria above have not been signed off for an App Store release. Build and run locally; sign with your own Apple team and container if you want to distribute.

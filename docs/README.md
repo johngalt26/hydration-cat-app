@@ -1,9 +1,8 @@
 # Hydration Cat Documentation
 
-Welcome to the Hydration Cat project documentation. This is your reference for architecture, code standards, development workflows, and deployment.
+Welcome to the Hydration Cat project documentation. This is your reference for architecture, code standards, and development workflows.
 
-**Project Status:** MVP Complete (Phases 1–3)  
-**Last Updated:** 2026-05-05
+**Project Status:** MVP code complete (Phases 1–3) for local build & run
 
 ## Documentation Map
 
@@ -52,19 +51,20 @@ Welcome to the Hydration Cat project documentation. This is your reference for a
    - File quick reference
    - Useful commands
    - Troubleshooting (camera, permissions, CloudKit)
-   - Deployment checklist
+   - Optional App Store distribution notes
 
-## Key Metrics at a Glance
+## Key Facts & Design Targets at a Glance
 
-| Metric | Value | Status |
-|--------|-------|--------|
-| **Build Status** | Clean (0 errors, 0 warnings) | ✓ Passing |
-| **Test Coverage** | 15 unit tests | ✓ Passing |
-| **Frame Latency** | <115ms (per frame @ 5fps) | ✓ On budget |
-| **Memory Footprint** | <150MB idle | ✓ Acceptable |
-| **Power Savings** | 30% in low-power mode | ✓ Verified |
-| **Privacy Manifest** | Camera + Vision APIs declared | ✓ Complete |
-| **CloudKit** | Private container provisioned | ✓ Ready |
+Performance numbers below are design targets, not measured results; no benchmark data or test fixtures are included in this repo.
+
+| Item | Value | Notes |
+|------|-------|-------|
+| **Tests** | 15 unit tests | `DrinkClassifierTests` (10) + `HydrationStoreTests` (5) |
+| **Frame Latency** | <115ms per frame @ 5fps | Design target |
+| **Memory Footprint** | <150MB idle | Design target |
+| **Power Savings** | ~30% in low-power mode | Design target |
+| **Privacy Manifest** | Camera + Vision APIs declared | Included |
+| **CloudKit** | Placeholder container `iCloud.com.example.hydrationcat` | Optional; not provisioned — set your own team & container to enable |
 
 ## Quick Navigation by Role
 
@@ -90,9 +90,10 @@ Welcome to the Hydration Cat project documentation. This is your reference for a
 3. Follow: [Developer Guide](./developer-guide.md) common tasks section
 4. Verify: Testing strategy in [Code Standards](./code-standards.md#testing-strategy)
 
-### I'm Deploying to App Store
-1. Review: [Project Overview](./project-overview-pdr.md) deployment checklist
-2. Follow: Checklist in [Developer Guide](./developer-guide.md) (final steps)
+### I Want to Distribute My Own Build
+This repo is not an App Store submission package. Bundle ID (`com.example.hydrationcat`) and iCloud container are placeholders; signing and iCloud setup are up to whoever builds it.
+1. Review: [Project Overview](./project-overview-pdr.md#deployment-checklist) deployment checklist
+2. Follow: [Optional App Store distribution](./developer-guide.md#optional-app-store-distribution) in the Developer Guide
 
 ## Architecture at a Glance
 
@@ -124,28 +125,30 @@ Welcome to the Hydration Cat project documentation. This is your reference for a
 |-------|-------|--------|
 | **Phase 1** | Skeleton, models, basic UI | ✓ Complete |
 | **Phase 2** | Camera detection pipeline | ✓ Complete |
-| **Phase 3** | Polish, CloudKit, ship | ✓ Complete |
-| **Phase 4** | Intelligence (hydration prediction) | Planned Q3 2026 |
-| **Phase 5** | Integrations (HealthKit) | Planned Q3 2026 |
-| **Phase 6** | Wearable support (watchOS) | Planned Q4 2026 |
-| **Phase 7** | Community & insights | Planned 2027 |
+| **Phase 3** | Polish, optional CloudKit, export | ✓ Complete (code) |
+| **Phase 4** | Intelligence (hydration prediction) | Future idea (unscheduled) |
+| **Phase 5** | Integrations (HealthKit) | Future idea (unscheduled) |
+| **Phase 6** | Wearable support (watchOS) | Future idea (unscheduled) |
+| **Phase 7** | Community & insights | Future idea (unscheduled) |
 
-## Acceptance Criteria ✓
+## Acceptance Criteria
 
-- [x] Build compiles without errors/warnings
-- [x] All 10 tests passing
-- [x] Drink detection works in ≥3 lighting conditions
-- [x] CloudKit sync functional with test iCloud account
-- [x] Privacy manifest accurate (camera + Vision APIs)
-- [x] No crash on camera permission denial
-- [x] No data loss in extended battery test
-- [x] Menu bar icon appears within 5s of launch
+Checklist for anyone validating a build on their own Mac. Results are not recorded in this repo.
+
+- [ ] Build compiles without errors/warnings
+- [ ] All 15 unit tests pass (`xcodebuild test -scheme HydrationCat`)
+- [ ] Drink detection works in ≥3 lighting conditions
+- [ ] CloudKit sync works with your own iCloud container (optional; otherwise local-only fallback works)
+- [x] Privacy manifest included (camera + Vision APIs)
+- [ ] No crash on camera permission denial
+- [ ] No data loss in extended battery test
+- [ ] Menu bar icon appears within 5s of launch
 
 
 ## Common Questions
 
 **Q: Where's the camera pipeline code?**  
-A: `Services/Camera/CameraService.swift` and `Services/Vision/PoseDetectionEngine.swift`. See [System Architecture](./system-architecture.md#camera-pipeline).
+A: `Services/Camera/CameraService.swift` and `Services/Vision/PoseDetectionEngine.swift`. See [System Architecture](./system-architecture.md#camera-pipeline-phase-2).
 
 **Q: How do I adjust drink detection sensitivity?**  
 A: Modify `DrinkClassifier.ratioThreshold` in `Services/Vision/DrinkClassifier.swift`. See [Developer Guide](./developer-guide.md#1-adjust-drink-detection-threshold).
@@ -192,8 +195,8 @@ docs/
 - `HydrationCat/Views/Charts/` — Chart components
 
 **Tests:**
-- `HydrationCatTests/DrinkClassifierTests.swift`
-- `HydrationCatTests/` — Additional test files
+- `HydrationCatTests/DrinkClassifierTests.swift` — 10 tests (classifier state machine + pose-ratio checks)
+- `HydrationCatTests/HydrationStoreTests.swift` — 5 tests (in-memory SwiftData store)
 
 ## Contributing Guidelines
 
@@ -212,6 +215,6 @@ docs/
 
 ---
 
-**Project Status:** MVP Complete ✓  
-**Build State:** 15 unit tests  
-**Ready to Ship:** Yes ✓
+**Project Status:** MVP code complete for local build & run  
+**Tests:** 15 unit tests  
+**Distribution:** Not an App Store submission package — signing, bundle ID, and iCloud are up to whoever builds it
